@@ -1,0 +1,12 @@
+{
+  "name": "mini-social-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "express": "latest",
+    "cookie-parser": "latest"
+  }
+}
